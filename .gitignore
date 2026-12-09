@@ -1,0 +1,28 @@
+# dependencies
+node_modules/
+
+# next.js
+.next/
+out/
+build/
+next-env.d.ts
+*.tsbuildinfo
+
+# env files (keep the example)
+.env*
+!.env.example
+
+# testing
+playwright-report/
+test-results/
+blob-report/
+playwright/.cache/
+
+# misc
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+
+# local Claude Code settings (personal)
+.claude/settings.local.json
