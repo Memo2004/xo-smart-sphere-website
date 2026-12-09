@@ -1,0 +1,487 @@
+{
+  "meta": {
+    "siteDescription": "XO Smart Sphere installs smart home and building systems across Egypt: lighting, AC, shading, home theater, sound, cameras, alarms and smart locks.",
+    "home": {
+      "title": "Smart home and building integration across Egypt",
+      "description": "Smart home and building systems for homes, villas, offices and shops in Egypt. Consultation, design, installation, training and ongoing support."
+    },
+    "about": {
+      "title": "About us",
+      "description": "XO Smart Sphere (eXperience Orchestration Smart Sphere) installs smart home and building systems across Egypt."
+    },
+    "services": {
+      "title": "Smart home services across Egypt",
+      "description": "Lighting, AC and shading control, home theater, sound systems, surveillance cameras, intrusion alarms and smart locks, installed across Egypt."
+    },
+    "contact": {
+      "title": "Contact us",
+      "description": "Book a consultation with XO Smart Sphere. Call or WhatsApp {phone}, or email {email}."
+    },
+    "privacy": {
+      "title": "Privacy notice",
+      "description": "How XO Smart Sphere collects, uses and stores the details you send through the consultation form on this website."
+    },
+    "notFound": {
+      "title": "Page not found"
+    }
+  },
+  "common": {
+    "skipToContent": "Skip to content",
+    "bookConsultation": "Book a consultation",
+    "bookShort": "Book",
+    "viewDetails": "View details",
+    "requestService": "Request this service",
+    "callUs": "Call us",
+    "whatsapp": "WhatsApp",
+    "messageWhatsapp": "Message us on WhatsApp",
+    "email": "Email",
+    "address": "Address",
+    "openMaps": "Open in Google Maps",
+    "menu": "Menu",
+    "closeMenu": "Close menu",
+    "mainNav": "Main",
+    "otherLanguage": "العربية",
+    "otherLanguageLabel": "Switch to Arabic",
+    "breadcrumb": "Breadcrumb",
+    "exploreServices": "Explore services",
+    "opensInNewTab": "(opens in a new tab)"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About us",
+    "services": "Services",
+    "contact": "Contact us"
+  },
+  "whatsapp": {
+    "greeting": "Hello XO Smart Sphere, I’d like to ask about a smart system for my space.",
+    "fabLabel": "Chat with us on WhatsApp"
+  },
+  "intro": {
+    "skip": "Skip intro",
+    "tagline": ""
+  },
+  "home": {
+    "hero": {
+      "title": "Smart living, designed around you.",
+      "summary": "XO Smart Sphere designs, installs and supports smart home and building systems for homes, villas, offices and shops across Egypt."
+    },
+    "segments": {
+      "title": "Spaces we work in",
+      "homes": "Homes",
+      "villas": "Villas",
+      "offices": "Offices",
+      "shops": "Shops",
+      "alt": {
+        "homes": "Open-plan apartment living room with warm, layered lighting at dusk",
+        "villas": "Modern two-storey villa with a pool, lit at dusk",
+        "offices": "Glass office building with lit floors at dusk",
+        "shops": "Shop front with lit window displays at dusk"
+      }
+    },
+    "services": {
+      "title": "What we install",
+      "intro": "Choose one system or combine several. We design them to work together in your space."
+    },
+    "stats": {
+      "title": "XO Smart Sphere in numbers",
+      "line": "From consultation to installation and support",
+      "clients": "Clients",
+      "engineers": "Engineers",
+      "years": "Years of experience"
+    },
+    "process": {
+      "title": "How we work",
+      "intro": "Three steps, one team, from the first conversation to long after installation."
+    },
+    "faq": {
+      "title": "Frequently asked questions"
+    },
+    "cta": {
+      "title": "Ready to transform your space?",
+      "text": "Tell us about your space and we’ll call you to arrange a consultation."
+    }
+  },
+  "process": {
+    "consultation": {
+      "title": "Consultation",
+      "text": "We listen to how you live or work and look at your space. You get clear advice on what makes sense for you and what doesn’t."
+    },
+    "design": {
+      "title": "Design",
+      "text": "We plan the systems, devices and wiring for your space and walk you through the plan before any work starts."
+    },
+    "installation": {
+      "title": "Installation and support",
+      "text": "Our engineers install and test everything, show you how to use it, and stay available when you need help later."
+    }
+  },
+  "faq": {
+    "_status": "draft",
+    "home": [
+      {
+        "q": "What does XO Smart Sphere do?",
+        "a": "XO Smart Sphere designs, supplies and installs smart home and building systems in Egypt. That includes lighting, AC and shading control, home theater and sound, surveillance cameras, intrusion alarms and smart locks. We also train you to use the system and support you after installation."
+      },
+      {
+        "q": "Where do you work?",
+        "a": "We work across Egypt, with homes, villas, offices and shops in every region. Tell us where your project is when you book, and we’ll confirm the details during the consultation."
+      },
+      {
+        "q": "Can you make an existing home smart, or only new buildings?",
+        "a": "Both. Many systems can be added to finished homes, while others are easier to plan during construction or renovation. We’ll tell you what fits your space after the consultation."
+      },
+      {
+        "q": "How much does a smart home system cost?",
+        "a": "The cost depends on your space, the systems you choose and how many rooms they cover, so we don’t publish fixed prices. After the consultation, we give you a clear quote for your project."
+      },
+      {
+        "q": "How do I control the systems?",
+        "a": "Depending on the systems you choose, you can control them from your phone, from wall panels or switches, or automatically with schedules and scenes. We set up what suits you and show you how to use it."
+      },
+      {
+        "q": "What happens after installation?",
+        "a": "We stay with you. Our team shows you how to use everything at handover and helps when you have questions or want changes later. We’ll explain the support details for your project after the consultation."
+      }
+    ]
+  },
+  "groups": {
+    "comfort": "Comfort",
+    "entertainment": "Entertainment",
+    "security": "Security"
+  },
+  "services": {
+    "title": "Our services",
+    "intro": "XO Smart Sphere installs eight smart systems for homes, villas, offices and shops across Egypt, grouped into comfort, entertainment and security.",
+    "_faqStatus": "draft",
+    "faqTitle": "Questions about {service}",
+    "siblingsTitle": "Related services",
+    "items": {
+      "lighting-control": {
+        "name": "Lighting Control",
+        "summary": "Set the right light for every moment, room by room or all at once.",
+        "metaTitle": "Lighting Control in Egypt",
+        "metaDescription": "Smart lighting control for homes, villas, offices and shops in Egypt: scenes, dimming and schedules. Installed and supported by XO Smart Sphere.",
+        "lead": "Turn off every light with one tap when you leave, or set a calm evening scene in the living room without walking to each switch.",
+        "body1": "We install smart lighting control that lets you dim, switch and group lights by room or by mood. Scenes such as “Dinner”, “Movie” or “Away” change several lights at once, and schedules can turn on outdoor and corridor lights at sunset.",
+        "body2": "We plan the lighting with you during the consultation, install and test it, and show you how to adjust scenes yourself. The same approach works in an apartment, a large villa, an office floor or a shop.",
+        "alt": "Living room with warm cove lighting around the ceiling and lit shelves",
+        "faq": [
+          {
+            "q": "Can I keep my current light switches?",
+            "a": "In many cases, yes. Whether your existing switches can stay depends on the wiring and the system we recommend, so we’ll confirm it after the consultation."
+          },
+          {
+            "q": "Can lights turn on automatically?",
+            "a": "Yes. Lights can follow schedules, scenes or sensors, for example turning on outdoor lights at sunset. We set up the automations you want during installation."
+          },
+          {
+            "q": "Does lighting control work in offices and shops?",
+            "a": "Yes. Offices and shops use the same idea at a larger scale, such as switching lights on and off with opening hours. We plan it around how your space is used."
+          }
+        ]
+      },
+      "ac-control": {
+        "name": "AC Control",
+        "summary": "Keep every room at a comfortable temperature without chasing remotes.",
+        "metaTitle": "Smart AC Control in Egypt",
+        "metaDescription": "Smart AC control for homes, villas, offices and shops in Egypt: room temperatures, schedules and remote control. Installed by XO Smart Sphere.",
+        "lead": "Cool the bedroom before you get home, and switch off the AC you forgot on from wherever you are.",
+        "body1": "With smart AC control you set the temperature for each room, create schedules for day and night, and see which units are running. You no longer need a separate remote for every unit.",
+        "body2": "During the consultation we look at your AC units and tell you which control option suits them. We then install it, connect it to your other systems where it makes sense, and show you how to use it.",
+        "alt": "Bright living room with a wall-mounted AC unit above a large sofa",
+        "faq": [
+          {
+            "q": "Will smart control work with my current AC units?",
+            "a": "It depends on the units you have. We check your AC models during the consultation and confirm what can be controlled."
+          },
+          {
+            "q": "Can I set different temperatures for different rooms?",
+            "a": "Yes. Each room or unit can have its own temperature and schedule, so the bedroom and the living room don’t have to match."
+          },
+          {
+            "q": "Can I turn off the AC when I’m away?",
+            "a": "Yes. You can switch units off remotely, or let a schedule or an “Away” scene do it for you."
+          }
+        ]
+      },
+      "shading-control": {
+        "name": "Shading Control",
+        "summary": "Open and close curtains and blinds with one touch or on a schedule.",
+        "metaTitle": "Smart Shading Control in Egypt",
+        "metaDescription": "Motorized curtains and blinds for homes, villas, offices and shops in Egypt, controlled by touch, schedule or scene. Installed by XO Smart Sphere.",
+        "lead": "Let the morning light in at the same time every day, and close every blind in the house with one tap when the afternoon sun gets strong.",
+        "body1": "We install motorized curtains, blinds and shades that you control by touch, by schedule or as part of a scene. One tap can close the shades and dim the lights for a movie.",
+        "body2": "We help you choose the right shading for each window, install the motors and controls, and set up the schedules and scenes you want.",
+        "alt": "Dining room with light roller blinds half lowered over large corner windows",
+        "faq": [
+          {
+            "q": "Can you motorize my existing curtains?",
+            "a": "Sometimes. It depends on the curtain track and the window, so we check during the consultation and recommend what fits."
+          },
+          {
+            "q": "Can shades open and close automatically?",
+            "a": "Yes. They can follow a schedule, such as opening in the morning and closing at sunset, or move as part of a scene."
+          },
+          {
+            "q": "What happens if the power goes out?",
+            "a": "That depends on the motors and controls chosen for your project. We’ll explain how your system behaves during a power cut after the consultation."
+          }
+        ]
+      },
+      "home-theater": {
+        "name": "Home Theater",
+        "summary": "A cinema experience at home, with picture, sound and lights working together.",
+        "metaTitle": "Home Theater Installation in Egypt",
+        "metaDescription": "Home theater design and installation in Egypt: screen, sound, lighting and seating planned together, from consultation to support, by XO Smart Sphere.",
+        "lead": "Press one button and the lights dim, the shades close and the movie starts.",
+        "body1": "We design and install home theaters that bring picture, surround sound and lighting together in one room. We plan the screen size, speaker positions and seating so every seat has a good view and clear sound.",
+        "body2": "Whether you have a dedicated room or want to upgrade your living room, we design around the space you have, install and calibrate the system, and show you how to use it.",
+        "alt": "Home theater room with a large screen, ambient wall lights and comfortable seating",
+        "faq": [
+          {
+            "q": "Do I need a dedicated room for a home theater?",
+            "a": "No. A dedicated room gives the best result, but we also design systems for living rooms. We’ll recommend what suits your space after the consultation."
+          },
+          {
+            "q": "Can the home theater work with my lights and shades?",
+            "a": "Yes. We can link it with lighting and shading control, so one action prepares the room for a movie."
+          },
+          {
+            "q": "Which equipment do you use?",
+            "a": "We choose the equipment for each project based on the room and your goals. We’ll go through the options with you after the consultation."
+          }
+        ]
+      },
+      "sound-system": {
+        "name": "Sound System",
+        "summary": "Music in one room or every room, each at its own volume.",
+        "metaTitle": "Multi-room sound systems in Egypt",
+        "metaDescription": "Multi-room sound systems for homes, villas, offices and shops in Egypt, with discreet speakers and simple control. Installed by XO Smart Sphere.",
+        "lead": "Play music in the kitchen while the kids listen to something else in their room, or play one playlist through the whole house.",
+        "body1": "We install sound systems with discreet ceiling or wall speakers, so you can play music in one room, a few rooms or everywhere at once, each at its own volume.",
+        "body2": "In shops and offices, background music can be divided into zones in the same way. We plan speaker positions with you, install and tune the system, and show you how to control it.",
+        "alt": "Living room wall with three wall-mounted speakers above a TV",
+        "faq": [
+          {
+            "q": "Can I play different music in different rooms?",
+            "a": "Yes. A multi-room system divides your space into zones, and each zone can play its own source at its own volume."
+          },
+          {
+            "q": "Will the speakers be visible?",
+            "a": "They don’t have to be. Ceiling and in-wall speakers keep the room clean, and we’ll recommend the right type for each room."
+          },
+          {
+            "q": "Is a sound system suitable for a shop or café?",
+            "a": "Yes. We plan background music zones for commercial spaces too, and we’ll confirm the setup after the consultation."
+          }
+        ]
+      },
+      "surveillance-camera": {
+        "name": "Surveillance Camera",
+        "summary": "See what is happening at home or at work, live or recorded, from your phone.",
+        "metaTitle": "Surveillance Camera Installation in Egypt",
+        "metaDescription": "Surveillance camera installation for homes, villas, offices and shops in Egypt, with live view and recordings on your phone. By XO Smart Sphere.",
+        "lead": "Check the front door, the garden or the shop floor from your phone, wherever you are.",
+        "body1": "We install indoor and outdoor surveillance cameras, with recording and live view on your phone. We plan camera positions to cover entrances and important areas without blind spots.",
+        "body2": "We set up recording, give secure access to the people you choose, and show you how to find and save footage. Cameras can also work with your intrusion alarm.",
+        "alt": "Dome security camera on the ceiling of a modern open-plan office",
+        "faq": [
+          {
+            "q": "Can I watch the cameras from my phone?",
+            "a": "Yes. We set up live view and recorded footage on your phone, with access only for the people you choose."
+          },
+          {
+            "q": "How long is footage kept?",
+            "a": "That depends on the number of cameras and the storage chosen. We’ll agree on the recording period with you after the consultation."
+          },
+          {
+            "q": "Do you install cameras outdoors?",
+            "a": "Yes. We install indoor and outdoor cameras and choose models suited to each location."
+          }
+        ]
+      },
+      "intrusion-alarm": {
+        "name": "Intrusion Alarm",
+        "summary": "Get alerted the moment a door, window or motion sensor is triggered.",
+        "metaTitle": "Intrusion Alarm Systems in Egypt",
+        "metaDescription": "Intrusion alarm systems for homes, villas, offices and shops in Egypt: door, window and motion sensors with instant alerts. By XO Smart Sphere.",
+        "lead": "Arm the alarm with one tap when you leave, and get an alert on your phone if a door or window opens while you’re away.",
+        "body1": "We install intrusion alarms with door and window contacts, motion sensors and a siren. You arm and disarm the system from a keypad, a wall panel or your phone.",
+        "body2": "We place sensors where they matter, test the whole system with you, and explain modes such as “Away” and “Night”, so the alerts you get mean something.",
+        "alt": "Wall-mounted smart control panel showing the alarm armed, next to climate, lighting and music controls",
+        "faq": [
+          {
+            "q": "Will I get an alert on my phone?",
+            "a": "Yes. When the alarm is triggered, you get a notification on your phone and the siren sounds on site."
+          },
+          {
+            "q": "Can I arm only part of the house at night?",
+            "a": "Yes. A night mode can protect doors and windows while you move freely inside."
+          },
+          {
+            "q": "Can the alarm work with cameras?",
+            "a": "Yes. We can link the alarm and the cameras, so you can check what triggered an alert."
+          }
+        ]
+      },
+      "smart-lock": {
+        "name": "Smart Lock",
+        "summary": "Open the door with your fingerprint, a code or your phone.",
+        "metaTitle": "Smart Lock Installation in Egypt",
+        "metaDescription": "Smart door locks for homes, villas, offices and shops in Egypt, with fingerprint, code and phone access. Installed by XO Smart Sphere.",
+        "lead": "No more lost keys: open the door with your fingerprint or a code, and give a visitor a code that only works when you choose.",
+        "body1": "We install smart locks that open by fingerprint, PIN code, card or phone, depending on the model. You can add and remove users and see who came in and when.",
+        "body2": "We check your door during the consultation, recommend a lock that fits it, install it, and set up access for your family or team.",
+        "alt": "Black smart lock with a keypad and fingerprint reader on a wooden door",
+        "faq": [
+          {
+            "q": "Will a smart lock fit my door?",
+            "a": "Most doors can take a smart lock, but it depends on the door type and thickness. We check during the consultation and recommend a model that fits."
+          },
+          {
+            "q": "What if the battery runs out?",
+            "a": "Smart locks warn you when the battery is low, and most have a backup way to open. We’ll explain the backup option for your lock at installation."
+          },
+          {
+            "q": "Can I give temporary access to guests?",
+            "a": "Yes, on models that support it. You can create codes for guests or workers and remove them when they’re no longer needed."
+          }
+        ]
+      }
+    }
+  },
+  "about": {
+    "summary": "XO Smart Sphere is a smart home and building integration company working across Egypt. We supply, install and support smart lighting, AC, shading, home theater, sound, surveillance, alarm and smart lock systems for homes, villas, offices and shops.",
+    "name": {
+      "title": "What XO stands for",
+      "text": "XO is short for eXperience Orchestration. We see a smart space as an orchestra: lights, climate, shades, sound and security each play their part, and our job is to make them work together so your space responds to the people in it."
+    },
+    "story": {
+      "title": "Our story",
+      "p1": "XO Smart Sphere started with a simple idea: smart technology should make daily life easier, not more complicated. Too often, systems are installed and then left for the owner to figure out.",
+      "p2": "So we work differently. We listen first, recommend only what you need, install it carefully and make sure you know how to use it. Today our engineers work with homes, villas, offices and shops across Egypt, and we stay with every client after installation."
+    },
+    "why": {
+      "title": "Why choose us?",
+      "points": [
+        {
+          "title": "One team, start to finish",
+          "text": "The same team handles consultation, design, installation, training and support, so nothing gets lost between contractors."
+        },
+        {
+          "title": "Advice that fits your space",
+          "text": "We recommend what suits how you live or work, not the biggest package."
+        },
+        {
+          "title": "Careful installation",
+          "text": "Our engineers install and test every system and leave your space clean and tidy."
+        },
+        {
+          "title": "Support after handover",
+          "text": "We show you how to use everything and stay available when you need help or want to add more."
+        }
+      ],
+      "alt": "Tablet showing a smart home control app with lighting, climate, shades and security"
+    }
+  },
+  "contact": {
+    "title": "Contact us",
+    "intro": "Tell us about your space and we’ll call you to arrange a consultation.",
+    "area": "Homes, villas, offices and shops across Egypt.",
+    "detailsTitle": "Other ways to reach us",
+    "follow": "Follow us"
+  },
+  "form": {
+    "title": "Book a consultation",
+    "requiredNote": "Name and phone number are required.",
+    "optional": "optional",
+    "name": "Name",
+    "namePlaceholder": "Your name",
+    "phone": "Phone number",
+    "phonePlaceholder": "Your phone number",
+    "phoneHint": "Egyptian mobile number, for example 01012345678",
+    "unitType": "Type of unit",
+    "unitTypePlaceholder": "Home, villa, office or shop",
+    "message": "Message",
+    "messagePlaceholder": "How can we help?",
+    "messageHint": "Up to 1000 characters",
+    "about": "About: {service}",
+    "removeService": "Remove {service} from this request",
+    "honeypot": "Leave this field empty",
+    "submit": "Send request",
+    "sending": "Sending…",
+    "privacy": "We use your details only to contact you about your request. Read our <link>privacy notice</link>.",
+    "errors": {
+      "summary": "Check the highlighted fields.",
+      "nameRequired": "Enter your name.",
+      "nameShort": "Enter at least 2 characters for your name.",
+      "nameLong": "Keep your name under 80 characters.",
+      "phoneRequired": "Enter your phone number.",
+      "phoneInvalid": "Enter an Egyptian mobile number, for example 01012345678.",
+      "unitLong": "Keep the type of unit under 80 characters.",
+      "messageLong": "Keep your message under 1000 characters."
+    },
+    "success": {
+      "title": "Consultation request sent.",
+      "text": "Our team will call you soon.",
+      "whatsapp": "Continue on WhatsApp",
+      "again": "Send another request"
+    },
+    "failure": {
+      "title": "We couldn’t send your request.",
+      "text": "Try again, or message us on WhatsApp.",
+      "tooMany": "You’ve sent several requests in a short time. Wait a few minutes and try again, or message us on WhatsApp.",
+      "retry": "Try again"
+    },
+    "wa": {
+      "intro": "Hello XO Smart Sphere, I just sent a consultation request.",
+      "name": "Name: {value}",
+      "unit": "Type of unit: {value}",
+      "service": "Service: {value}"
+    }
+  },
+  "privacy": {
+    "title": "Privacy notice",
+    "updated": "Last updated: 9 December 2026",
+    "intro": "This notice explains, in plain language, what happens to the details you send us through the consultation form on this website.",
+    "sections": [
+      {
+        "title": "What we collect",
+        "text": "When you send the consultation form, we collect your name and phone number and, if you add them, the type of unit and your message. We also record the page you sent the form from, the service you asked about, the website language, and how you found us, for example an ad or a search engine."
+      },
+      {
+        "title": "Why we collect it",
+        "text": "We use these details only to contact you about your request, prepare your consultation, and understand which pages and ads bring requests. We don’t sell your details or share them with others for marketing."
+      },
+      {
+        "title": "Where it is stored",
+        "text": "Your request is sent to our team by email and saved in a Google Sheet that only XO Smart Sphere staff can open. Google stores this data for us."
+      },
+      {
+        "title": "Analytics",
+        "text": "This website uses Google Analytics and the Meta Pixel to count visits and measure the results of our ads. These tools may use cookies and collect information such as the pages you visit and the type of device you use. You can block them in your browser settings or with a content blocker."
+      },
+      {
+        "title": "How long we keep it",
+        "text": "We keep your request for as long as we need it to serve you and follow up on your project, and then we delete it."
+      },
+      {
+        "title": "Your choices",
+        "text": "To see, correct or delete your details, email {email}. We’ll reply and act on your request as soon as we can."
+      }
+    ],
+    "contact": "Questions about this notice? Email {email} or call {phone}."
+  },
+  "footer": {
+    "pages": "Pages",
+    "contact": "Contact",
+    "follow": "Follow us",
+    "privacy": "Privacy notice",
+    "rights": "© {year} XO Smart Sphere. All rights reserved."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "The page you’re looking for doesn’t exist or has moved.",
+    "back": "Go to the home page"
+  }
+}
