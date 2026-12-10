@@ -9,6 +9,7 @@ export const LOGO_SRC = {
   dark: "/images/logo-xo-dark.webp",
   lightSm: "/images/logo-xo-light-sm.webp",
   darkSm: "/images/logo-xo-dark-sm.webp",
+  whiteSm: "/images/logo-xo-white-sm.webp",
 } as const;
 
 export const LOGO_VIEWBOX = `${LOGO_BOX.x} ${LOGO_BOX.y} ${LOGO_BOX.width} ${LOGO_BOX.height}`;

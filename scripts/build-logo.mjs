@@ -3,7 +3,8 @@
 // Outputs:
 //   public/images/logo-xo-{light,dark}.png      full size, transparent (OG images, source of the rest)
 //   public/images/logo-xo-{light,dark}.webp     880 px wide (intro)
-//   public/images/logo-xo-{light,dark}-sm.webp  240 px wide (header, footer, menu)
+//   public/images/logo-xo-{light,dark}-sm.webp  240 px wide (header, menu)
+//   public/images/logo-xo-white{.png,.webp,-sm.webp}  solid white mark (footer)
 //   public/logo.png                             512×512 on white (JSON-LD logo)
 //   src/app/apple-icon.png                      180×180 on white
 //   src/app/icon.svg                            favicon; switches variant with the browser theme
@@ -68,7 +69,15 @@ const write = (buf, name) =>
 const a = await write(rgba, "logo-xo-light.png");
 await write(dark, "logo-xo-dark.png");
 
-for (const v of ["light", "dark"]) {
+// 3. White variant: the same shape in solid white, for the navy footer.
+const white = Buffer.from(rgba);
+for (let o = 0; o < white.length; o += 4) {
+  if (!white[o + 3]) continue;
+  white[o] = white[o + 1] = white[o + 2] = 255;
+}
+await write(white, "logo-xo-white.png");
+
+for (const v of ["light", "dark", "white"]) {
   const full = `${OUT}/logo-xo-${v}.png`;
   await sharp(full).resize({ width: 880 }).webp({ quality: 90, alphaQuality: 90 }).toFile(`${OUT}/logo-xo-${v}.webp`);
   await sharp(full).resize({ width: 240 }).webp({ quality: 90, alphaQuality: 90 }).toFile(`${OUT}/logo-xo-${v}-sm.webp`);

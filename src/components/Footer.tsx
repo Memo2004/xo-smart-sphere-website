@@ -22,7 +22,7 @@ export async function Footer() {
       <div className="container-x grid gap-10 py-14 md:grid-cols-2 md:py-16 lg:grid-cols-4 lg:gap-12">
         <div className="flex flex-col gap-4">
           <Link href="/" className="flex min-h-11 items-center gap-2.5 self-start">
-            <LogoMark tone="dark" className="h-8 w-auto" />
+            <LogoMark tone="white" className="h-8 w-auto" />
             <span className="font-heading text-lg font-bold">{site.name}</span>
           </Link>
           <p className="max-w-xs text-white/75">{locale === "ar" ? ti("tagline") : site.tagline}</p>

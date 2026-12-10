@@ -299,7 +299,7 @@ real iPhone (Safari) and one real Android phone (Chrome).
 | English only (button "العربية" was inert) | Full Arabic RTL version | Owner decision |
 | Static intro frame with progress bar | Same frame; the logo is drawn in (mask reveal of the real artwork), progress fills, once per session | Owner decision |
 | No FAQ, no privacy page, no header CTA | Added | SEO/GEO, trust, faster booking |
-| Logo as white-background PNG | Owner's logo with transparent background; dark variant only on dark sections (footer, OG images) | Works on white and on the navy footer |
+| Logo as white-background PNG | Owner's logo with transparent background; solid white variant in the navy footer, dark variant on OG images | Works on white and on the navy footer |
 
 ---
 
