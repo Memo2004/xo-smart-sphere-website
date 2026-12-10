@@ -80,7 +80,13 @@ export function LeadForm({ serviceNames }: Props) {
     setErrors(fieldErrors);
     const firstInvalid = FIELD_ORDER.find((f) => fieldErrors[f]);
     if (firstInvalid) {
-      fieldRefs.current[firstInvalid]?.focus();
+      const field = fieldRefs.current[firstInvalid];
+      if (field) {
+        // Safari ignores scroll-padding when focus() scrolls, so the label could end up under the sticky
+        // header. Centre the field ourselves, then focus without a second scroll.
+        field.scrollIntoView({ block: "center", behavior: "auto" });
+        field.focus({ preventScroll: true });
+      }
       return;
     }
 
