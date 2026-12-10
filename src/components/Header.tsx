@@ -13,7 +13,10 @@ export async function Header() {
   const longLabel = "hidden sm:inline";
 
   return (
-    <header className="sticky top-0 z-50 border-b border-border bg-bg/90 backdrop-blur-md supports-[backdrop-filter]:bg-bg/80">
+    <header className="sticky top-0 z-50 border-b border-border">
+      {/* The blur sits on its own layer: backdrop-filter on the header itself would make it the containing
+          block for the fixed full-screen menu and squeeze the menu to the header's height. */}
+      <div aria-hidden="true" className="absolute inset-0 -z-10 bg-bg/90 backdrop-blur-md supports-[backdrop-filter]:bg-bg/80" />
       <div className="container-x flex h-16 items-center justify-between gap-2 md:h-20">
         <Link href="/" className="flex min-h-11 min-w-0 items-center gap-2 lg:gap-2.5">
           <LogoMark className="h-7 w-auto shrink-0 md:h-8" />

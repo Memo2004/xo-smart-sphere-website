@@ -128,3 +128,27 @@ test("FAQ answers open and close", async ({ page, browserName }) => {
   await first.locator("summary").click();
   await expect(first).not.toHaveAttribute("open");
 });
+
+test.describe("phone menu", () => {
+  test.skip(({ browserName }) => browserName !== "chromium", "runs once");
+  for (const [w, h, locale] of [[360, 800, "en"], [393, 852, "ar"], [667, 375, "ar"], [820, 1180, "en"]] as const) {
+    test(`fills the screen and shows every link at ${w}x${h} (${locale})`, async ({ page }) => {
+      await page.setViewportSize({ width: w, height: h });
+      await page.goto(`/${locale}`);
+      await page.locator("header button[aria-expanded]").click();
+      const menu = page.getByRole("dialog");
+      await expect(menu).toBeVisible();
+      const box = await menu.boundingBox();
+      expect(box?.width).toBe(w);
+      expect(box?.height).toBe(h);
+      const links = menu.locator("nav a");
+      await expect(links).toHaveCount(4);
+      for (const link of await links.all()) {
+        await link.scrollIntoViewIfNeeded();
+        await expect(link).toBeInViewport();
+      }
+      await page.keyboard.press("Escape");
+      await expect(menu).toBeHidden();
+    });
+  }
+});
